@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Reconstructed scenario: 6 platoons x 5 CAVs on a 3x3 grid (see README). -->
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+  <vType id="cav" vClass="passenger" carFollowModel="Krauss" sigma="0" length="4.5" minGap="2.0" tau="0.8" accel="2.6" decel="4.5" maxSpeed="15.0" speedFactor="1.0" speedDev="0" color="1,0.85,0"/>
+  <vType id="cav_leader" vClass="passenger" carFollowModel="Krauss" sigma="0" length="4.5" minGap="2.0" tau="0.8" accel="2.6" decel="4.5" maxSpeed="15.0" speedFactor="1.0" speedDev="0" color="0,0.8,0.9"/>
+  <route id="r_p1" edges="A0A1 A1B1 B1C1 C1C2"/>
+  <route id="r_p2" edges="C0B0 B0B1 B1B2 B2A2"/>
+  <route id="r_p3" edges="A2A1 A1B1 B1B0 B0C0"/>
+  <route id="r_p4" edges="C2C1 C1B1 B1A1 A1A0"/>
+  <route id="r_p5" edges="B0B1 B1B2 B2C2 C2C1"/>
+  <route id="r_p6" edges="C1B1 B1A1 A1A2 A2B2"/>
+  <vehicle id="p1_1" type="cav_leader" route="r_p1" depart="0.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p1_2" type="cav" route="r_p1" depart="0.75" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p1_3" type="cav" route="r_p1" depart="1.5" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p1_4" type="cav" route="r_p1" depart="2.25" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p1_5" type="cav" route="r_p1" depart="3.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p2_1" type="cav_leader" route="r_p2" depart="5.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p2_2" type="cav" route="r_p2" depart="5.75" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p2_3" type="cav" route="r_p2" depart="6.5" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p2_4" type="cav" route="r_p2" depart="7.25" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p2_5" type="cav" route="r_p2" depart="8.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p3_1" type="cav_leader" route="r_p3" depart="10.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p3_2" type="cav" route="r_p3" depart="10.75" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p3_3" type="cav" route="r_p3" depart="11.5" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p3_4" type="cav" route="r_p3" depart="12.25" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p3_5" type="cav" route="r_p3" depart="13.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p4_1" type="cav_leader" route="r_p4" depart="15.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p4_2" type="cav" route="r_p4" depart="15.75" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p4_3" type="cav" route="r_p4" depart="16.5" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p4_4" type="cav" route="r_p4" depart="17.25" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p4_5" type="cav" route="r_p4" depart="18.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p5_1" type="cav_leader" route="r_p5" depart="20.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p5_2" type="cav" route="r_p5" depart="20.75" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p5_3" type="cav" route="r_p5" depart="21.5" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p5_4" type="cav" route="r_p5" depart="22.25" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p5_5" type="cav" route="r_p5" depart="23.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p6_1" type="cav_leader" route="r_p6" depart="24.0" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p6_2" type="cav" route="r_p6" depart="24.75" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p6_3" type="cav" route="r_p6" depart="25.5" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p6_4" type="cav" route="r_p6" depart="26.25" departLane="best" departSpeed="max" departPos="base"/>
+  <vehicle id="p6_5" type="cav" route="r_p6" depart="27.0" departLane="best" departSpeed="max" departPos="base"/>
+</routes>

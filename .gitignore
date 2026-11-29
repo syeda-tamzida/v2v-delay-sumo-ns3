@@ -1,2 +1,7 @@
 __pycache__/
 .ipynb_checkpoints/
+results/raw/
+sumo/fcd.xml
+ns3/v2v_sumo_trace_v2
+ns3/v2v_sumo_trace
+sumo/*.xml.gz
